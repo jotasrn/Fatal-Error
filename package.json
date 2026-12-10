@@ -23,7 +23,7 @@
     "tauri:build": "cargo build --manifest-path src-tauri/Cargo.toml --release"
   },
   "dependencies": {
-    "b4a": "^1.6.6",
+    "b4a": "^1.9.1",
     "electron-updater": "^6.8.11",
     "hyperswarm": "^4.8.4"
   },
